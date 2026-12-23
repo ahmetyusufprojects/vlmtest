@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "build:pages": "tsc -b && vite build --base=/vlm-exam-lab/",
+    "build:pages": "tsc -b && vite build --base=/vlmtest/",
     "lint": "oxlint src",
     "preview": "vite preview"
   },
