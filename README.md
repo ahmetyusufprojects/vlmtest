@@ -11,6 +11,12 @@ npm run dev
 
 Üretim derlemesi için `npm run build`, kaynak lint kontrolü için `npm run lint` çalıştırın. OpenRouter API anahtarını **Ayarlar / Görsel** bölümüne girin. Anahtar bu tarayıcının `localStorage` alanında tutulur; modellerle analiz başlatıldığında görsel OpenRouter API’sine gönderilir.
 
+## GitHub Pages
+
+`main` dalına her push yapıldığında `.github/workflows/deploy-pages.yml` siteyi otomatik olarak derleyip GitHub Pages'e yayınlar. İlk yayınlamada GitHub deposunda **Settings → Pages → Build and deployment → Source** seçeneğinin **GitHub Actions** olduğundan emin olun. İsterseniz aynı workflow'u **Actions → Deploy to GitHub Pages → Run workflow** üzerinden elle de başlatabilirsiniz.
+
+Bu depo için yayın adresi: <https://ahmetyusufprojects.github.io/vlmtest/>.
+
 ## Yapı
 
 - `src/services/openrouter.ts`: Model kataloğu, Vision API istemcisi, JSON ayrıştırma ve maliyet kestirimi.
